@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+tmp/
+check_env.py
+run_tests.py
+launch_bat.py
+install_deps.bat
+install_log.txt
+gh_login.bat
+gh_login_log.txt
